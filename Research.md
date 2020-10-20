@@ -16,7 +16,7 @@ _Young people already can get involved, this is also possible through various yo
 
 **Which possibilities of youth commitment or participation in decision making do exist right now, without being or becoming part in a political organisation?** 
 
-_A few years ago we invested a four-digit amount in a “Youth Municipal Council” project - the support was provided by SPES. If SOMEONE, even young people, have or have an opinion, then they will stand by it too. In my opinion, this also applies to working in a political organization._
+_A few years ago we invested a four-digit amount in a “Youth Municipal Council” project - the support was provided by SPES. If SOMEONE, even young people, have an opinion, then they will stand by it. In my opinion, this also applies to working in a political organization._
 
 **Assuming there is an Application (Mobile App, Website,…) that would provide the Youth with the possibility to talk and discuss political issues. How should the given inputs or results be able to be evaluated to make political decisions or to start working on the topics in a reasonable way based on that data?**
 
