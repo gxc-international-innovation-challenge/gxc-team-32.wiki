@@ -7,5 +7,4 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen; (Mantas Gedrimas
 **Chapters:**
 
 01- Canvas
-
 02- Research 
