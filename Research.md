@@ -40,7 +40,11 @@ Just discussing about political matters in online forums of any kind don´t seem
 # Open Questions
 Are there already projects at KJR regarding the topic youth participation?
 If yes, are there already any findings or data and documents in general that can be used to work on our project?
+
 As we are working on a project that will include a lot of users and also a lot of underage users. What about the privacy guidelines? Are there any specific guidelines of the KJR we should or have to use? 
+
 Is the challenge about local participation in Munich or in general?
+
 How much should the involvement of the parents be in the use of the tool? Should the 6 year olds already be able/allowed to work on their own?
+
 As the challenge is referring to a very broad age range of 6-21. Do we have to take the whole age range in mind, or is it possible to choose inside the range?
