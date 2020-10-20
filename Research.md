@@ -1,3 +1,6 @@
+
+# Stuff from Mural
+
 # Interviews
 
 ## Interview 1
@@ -34,3 +37,10 @@ _• Budget: All estimates, supplementary estimates and financial statements, as
 At least in my hometown Nussbach there is already a variety of different possibilities to participate in political matters. The bigger problem rather than possibilities to participate is being informed on how to participate and use the possibilities. 
 Just discussing about political matters in online forums of any kind don´t seem the right way to get reasonable results which can be converted to political decisions. Provide a platform for politics to target specific groups by queries looks like a good starting point to tackle the problem.
 
+# Open Questions
+Are there already projects at KJR regarding the topic youth participation?
+If yes, are there already any findings or data and documents in general that can be used to work on our project?
+As we are working on a project that will include a lot of users and also a lot of underage users. What about the privacy guidelines? Are there any specific guidelines of the KJR we should or have to use? 
+Is the challenge about local participation in Munich or in general?
+How much should the involvement of the parents be in the use of the tool? Should the 6 year olds already be able/allowed to work on their own?
+As the challenge is referring to a very broad age range of 6-21. Do we have to take the whole age range in mind, or is it possible to choose inside the range?
