@@ -4,7 +4,7 @@
 
 With Gerhard Gebeshuber mayor of Nussbach in Upper Austria
 
-How is the current process of making decisions regarding Kids and Youth? How is decided which topics are discussed? Who is included in decision making?
+**How is the current process of making decisions regarding Kids and Youth? How is decided which topics are discussed? Who is included in decision making?**
 
 _In principle, such areas are assigned to the respective committee for advice, which then submits a proposal to the appropriate bodies. When making decisions in the school or kindergarten area, the guidelines of the responsible authorities in the state must of course be followed, but the pedagogical assessment of our employees is also taken into account._
 
