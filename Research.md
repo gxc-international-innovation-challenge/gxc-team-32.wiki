@@ -20,7 +20,8 @@ _A few years ago we invested a four-digit amount in a “Youth Municipal Council
 
 **Assuming there is an Application (Mobile App, Website,…) that would provide the Youth with the possibility to talk and discuss political issues. How should the given inputs or results be able to be evaluated to make political decisions or to start working on the topics in a reasonable way based on that data?**
 
-_Experience from various websites (online paper, comments on various newspaper articles) shows that most of the comments cannot be used. The opinions are very pertinent, mostly emotional and negative. Therefore, if the basic attitude of the user does not change, I do not see a representative representation of a problem. Everyone has the opportunity to contact me or the employees of the municipal office or the political representatives - in person or in writing. I reject emotional “bad news” machinations!_
+_Experience from various websites (online paper, comments on various newspaper articles) shows that most of the comments cannot be used. The opinions are very pertinent, mostly emotional and negative. Therefore, if the basic attitude of the user does not change, I do not see a suitable representation of a problem. Everyone has the opportunity to contact me or the employees of the municipal office or the political representatives - in person or in writing. I reject emotional “bad news” machinations!_
+
 _In a different way, I see targeted surveys among young people by the community, where target group-specific queries are worked out._
 
 **From the decision making point of view, would such an application be useful to search for serious discussions with the youth regarding political issues? If yes, which functions make therefore sense to enable a reasonable use?**
