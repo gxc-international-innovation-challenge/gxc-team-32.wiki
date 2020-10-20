@@ -22,7 +22,7 @@ _A few years ago we invested a four-digit amount in a “Youth Municipal Council
 
 _Experience from various websites (online paper, comments on various newspaper articles) shows that most of the comments cannot be used. The opinions are very pertinent, mostly emotional and negative. Therefore, if the basic attitude of the user does not change, I do not see a suitable representation of a problem. Everyone has the opportunity to contact me or the employees of the municipal office or the political representatives - in person or in writing. I reject emotional “bad news” machinations!_
 
-_In a more productive way, I see targeted surveys among young people by the community, where target group-specific queries are worked out._
+_As a more productive way, I see targeted surveys among young people by the community, where target group-specific queries are worked out._
 
 **From the decision making point of view, would such an application be useful to search for serious discussions with the youth regarding political issues? If yes, which functions make therefore sense to enable a reasonable use?**
 
