@@ -4,8 +4,8 @@ Challenge 3: Munich City District Youth Association The future of youth particip
 
 Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen; (Mantas Gedrimas?)
 
-**Chapters:**
+**Pages:**
 
-01- Canvas
+01- Canvas: visualization of the team alignment
 
-02- Research 
+02- Research: research on the topic, interviews with stakeholders, open questions to the challenge giver
