@@ -25,8 +25,8 @@ _In a different way, I see targeted surveys among young people by the community,
 
 **From the decision making point of view, would such an application be useful to search for serious discussions with the youth regarding political issues? If yes, which functions make therefore sense to enable a reasonable use?**
 
-_Basically I do not consider internet forums of any kind to be a suitable place to develop solutions. Serious concerns can be brought up in any technical form (email, phone, what's app), then they can be discussed and followed up in a suitable manner. For example, as part of their visit in 3rd grade elementary school at the municipal office, children have the opportunity to ask questions or to make suggestions with me in the meeting room in the municipal council seating arrangement._
-_Often there is also a lack of comfort for the "people", so one would have to ask some questions from my point of view:_
+_Basically I do not consider internet forums of any kind to be a suitable place to develop solutions. Serious concerns can be brought up in any technical form (email, phone, WhatsApp), then they can be discussed and followed up in a suitable manner. For example, as part of their visit in 3rd grade elementary school at the municipal office, children have the opportunity to ask questions or to make suggestions with me in the meeting room in the municipal council seating arrangement._
+_Often there is also a lack of comfort for the people, so one would have to ask some questions from my point of view:_
 _• Does everyone read the Community news? These are sent to every household by post and online too._
 _• Homepage: Do the citizens (young and old) find out what is happening in the community?_
 _• Municipal council meetings are PUBLIC: How many citizens (young and old) take part?_
