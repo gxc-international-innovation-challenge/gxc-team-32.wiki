@@ -6,6 +6,6 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen; (Mantas Gedrimas
 
 ### Pages:
 
-**01 Team Canvas:** visualization of the team alignment
+**01 Team Canvas:** Visualization of the team alignment
 
-**02 Research:** research on the topic, interviews with stakeholders, open questions to the challenge giver
+**02 Research:** Research on the topic, interviews with stakeholders, open questions to the challenge giver as well as a conclusion about the current findings.
