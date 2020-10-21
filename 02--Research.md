@@ -103,7 +103,7 @@ _Nowadays we take political opinions more seriously, although there are still so
 
 ## Interview 4
 
-With Kalina, 19, from Bulgaria
+With Kalina, 19, from Bulgaria.
 
 **What do you feel like is the best way to motivate your age group into taking part in youth programs?**
 
