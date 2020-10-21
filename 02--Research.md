@@ -48,7 +48,7 @@ With Tatjana Kirn, 20, from Munich, Germany.
 
 **What do you feel like is the best way to motivate your age group into taking part in youth programs?**
 
-_I have no clue_
+_I have no clue._
 
 **Are you politically active?**
 
@@ -57,7 +57,7 @@ _No._
 **What is something that is likely to persuade you to go into political activities?**
 
 _Extract of topics: climate change, animal rights, human rights, same rights for everyone_
-_However, for all those I would only put effort into if I had the feeling it would actually change anything/people would listen_.
+_However, for all those I would only put effort into if I had the feeling it would actually change anything/people would listen._
 
 **What is it that makes you personally feel empowered?**
 
@@ -76,19 +76,19 @@ With Nancy Komian, 21, from Paris, France.
 
 **What do you feel like is the best way to motivate your age group into taking part in youth programs?**
 
-_The best way to motivate my age group is to inform them about the actual challenges of the society and emphasize the fact that everyone has to do something and can do something_ 
+_The best way to motivate my age group is to inform them about the actual challenges of the society and emphasize the fact that everyone has to do something and can do something._ 
 
 **Are you politically active?**
 
- _I am only politically active because I take part in presidential votes, but I am not involved in any political party_
+ _I am only politically active because I take part in presidential votes, but I am not involved in any political party._
 
 **What is something that is likely to persuade you to go into political activities?**
 
-_When I feel that the extremists parties might have a chance to pass, I am very motivated to go into political activities_
+_When I feel that the extremists parties might have a chance to pass, I am very motivated to go into political activities._
 
 **What is it that makes you personally feel empowered?**
 
-_The fact that I can vote and take part in demonstrations_
+_The fact that I can vote and take part in demonstrations._
 
  **One a scale of 1-10 (10 being the highest) how likely are you to join a program that would impact youth politics in society?**
 
@@ -97,7 +97,7 @@ _9 !!!_
 
 **Do you feel that the political opinions or young people are considered?**
 
-_Nowadays we take political opinions more seriously, although there are still some people who seems very suspicious. In France, for example there is a mayor who is 18 years old_
+_Nowadays we take political opinions more seriously, although there are still some people who seems very suspicious. In France, for example there is a mayor who is 18 years old._
 
 # Open Questions
 Are there already projects at KJR regarding the topic youth participation?
