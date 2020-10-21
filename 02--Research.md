@@ -99,6 +99,33 @@ _9 !!!_
 
 _Nowadays we take political opinions more seriously, although there are still some people who seems very suspicious. In France, for example there is a mayor who is 18 years old._
 
+## Interview 4
+
+**What do you feel like is the best way to motivate your age group into taking part in youth programs?**
+
+_The activities that the youth group undertake have to suit the age group such as more sporty activities where teamwork is required or activities that let you get to know the people in the group. Adrenaline activities because we have a lot of energy. A wide variety of activities which suit multiple interests. If mini trips are involved that usually motivates people more._
+
+**Are you politically active?**
+
+_No_
+
+**What is something that is likely to persuade you to go into political activities?**
+
+_If the subject of discussion suits my interests._
+
+**What is it that makes you personally feel empowered?**
+
+_When I’m doing what I love (drawing) and I know that I’m good at it. When I’m able to persuade people into pursuing something or liking something. When I stand up for myself in an argument and stay calm and collected._
+
+**On a scale of 1-10 (10 being the highest) how likely are you to join a program that would impact youth politics in society?**
+
+_8_
+
+**Do you feel that the political opinions or young people are considered?**
+
+_No because more people think we are immature and don’t have valid opinions or points as we are still in the early stages of our lives. This though is wrong as often we have more valid views than the adults as we see many things through different perspectives and are therefore able to make observations and connections through a younger and more open mindset. Also sometimes adults don’t have our best interest at hand when it comes to politics so young people should be allowed to stand up for their rights, interests and  basic human needs._
+
+
 # Open Questions
 Are there already projects at KJR regarding the topic youth participation?
 If yes, are there already any findings or data and documents in general that can be used to work on our project?
