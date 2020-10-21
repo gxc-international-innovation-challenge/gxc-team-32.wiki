@@ -140,6 +140,6 @@ How much should the involvement of the parents be in the use of the tool? Should
 
 As the challenge is referring to a very broad age range of 6-21. Do we have to take the whole age range in mind, or is it possible to choose inside the range?
 
-# Summary 
+# Conclusion 
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-21%20at%2014.31.36.png]]
