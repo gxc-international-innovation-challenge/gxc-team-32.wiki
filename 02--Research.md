@@ -142,4 +142,4 @@ As the challenge is referring to a very broad age range of 6-21. Do we have to t
 
 # Conclusion 
 
-[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-21%20at%2014.31.36.png]]
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-21%20at%2014.40.56.png]]
