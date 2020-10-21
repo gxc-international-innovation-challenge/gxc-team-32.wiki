@@ -1,7 +1,6 @@
 # Research 
 
-[[://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-21%20at%2010.18.42.png
-
+[[://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-21%20at%2010.18.42.png]]
 
 # Interviews
 
