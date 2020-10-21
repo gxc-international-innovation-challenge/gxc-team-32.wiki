@@ -80,7 +80,7 @@ _The best way to motivate my age group is to inform them about the actual challe
 
 **Are you politically active?**
 
- _I am only politically active because I take part in presidential votes, but I am not involved in any political party _
+ _I am only politically active because I take part in presidential votes, but I am not involved in any political party_
 
 **What is something that is likely to persuade you to go into political activities?**
 
@@ -92,7 +92,7 @@ _The fact that I can vote and take part in demonstrations_
 
  **One a scale of 1-10 (10 being the highest) how likely are you to join a program that would impact youth politics in society?**
 
-_ 9 !!! _
+_9 !!!_
 
 
 **Do you feel that the political opinions or young people are considered?**
