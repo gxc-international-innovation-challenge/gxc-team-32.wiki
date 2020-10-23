@@ -12,4 +12,4 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **03 Research 2:** Findings from challenge giver meeting, specific research on the topic
 
-**04 Problem Statement:** precise statement of the problem 
+**04 Problem Statement:** Precise statement of the problem 
