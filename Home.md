@@ -8,4 +8,8 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **01 Team Canvas:** Visualization of the team alignment.
 
-**02 Research:** Research on the topic, interviews with stakeholders, open questions to the challenge giver as well as a conclusion about the current findings.
+**02 Research 1:** Research on the topic, interviews with stakeholders, open questions to the challenge giver as well as a conclusion about the current findings.
+
+**03 Research 2:** Findings from challenge giver meeting, specific research on the topic
+
+**04 Problem Statement:** precise statement of the problem 
