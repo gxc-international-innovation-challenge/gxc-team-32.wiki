@@ -2,6 +2,8 @@
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Reseach%20Just%20Lost.png]]
 
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/e02f446a-8674-45f8-81f0-e8541f896711.png]]
+
 # Interviews
 
 ## Interview 1
