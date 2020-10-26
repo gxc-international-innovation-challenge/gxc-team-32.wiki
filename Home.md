@@ -10,6 +10,4 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **02 Research 1:** Research on the topic, interviews with stakeholders, open questions to the challenge giver as well as a conclusion about the current findings.
 
-**03 Research 2:** Findings from challenge giver meeting, specific research on the topic
-
-**04 Problem Statement:** Precise statement of the problem 
+**03 Problem Statement:** Precise statement of the problem 
