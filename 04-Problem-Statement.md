@@ -1,1 +1,11 @@
 # Problem Statement
+
+The KJR is currently facing the problem that they cannot connect as much with their youth participants because of Corona. Before the virus outbreak it was possible to offer a large leisure program to their participants between 6 and 21. Now Corona measures are strict, and many are too scared to meet with a lot of people. 
+
+This means that the KJR wants to find a platform where members can connect on a digital basis by means of a website or app. With this the youngsters will be able to participate online in discussions and will be able to know what is going on within the organization for example which events and projects are currently created by the KJR.
+
+
+
+
+
+
