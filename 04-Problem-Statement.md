@@ -5,6 +5,6 @@ The KJR is currently facing the problem that they cannot connect as much with th
 This means that the KJR wants to find a platform where members can connect on a digital basis by means of a website or app. With this the youngsters will be able to participate online in discussions and will be able to know what is going on within the organization for example which events and projects are currently created by the KJR.
 
 
- [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Purple%20Red%20Maintain%20a%20healthy%20lifestyle%20purple%20Coronavirus%20Instagram%20Post.mp4]]
+ [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-26%20at%2019.21.33.png]]
 
 
