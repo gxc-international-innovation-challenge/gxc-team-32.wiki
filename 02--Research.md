@@ -200,6 +200,7 @@ Tool must be good, and they can discuss it with their internal IT.
 And IT can order external help.
  
 **Lifetime of the Tool?**
+
 Corona was what kicked the idea into gear, it now is necessary to use digital tools.
 Now is a good time to get youngsters committed to such tools. And it will be used after.
  
