@@ -278,4 +278,4 @@ Not all action/responsibility should lie with the moderator
 
 # Conclusion 
 
-[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-21%20at%2014.40.56.png]]
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/conclusion.png]]
