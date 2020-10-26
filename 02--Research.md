@@ -171,25 +171,31 @@ KJR particularly, for the facilities and youth organisations.
 If it finds supporters it might be considered by the city of Munich.
   
 **Should parents have access?**
+
 Exclusively for youngsters.
 Parents can look at a child's profile but should not have their own account. 
  
 **How many users(youngsters)?**
+
 Can’t answer it. Corona times are relevant, how long is it necessary to participate digitally?
 Do the youngsters truly like the tool?
 14 year and older have 40 youth centers available to participate.
  
 **Will the tool integrate into larger Systems?**
+
 The KJR is separated from the academic system. Its solely for the youth association.
  
 **Should the prototype the website ( colour scheme) ?**
+
 You are free in the design; the websites address adults and the facility and Instagram address the youngsters and they are vastly different.
  
 **Participation in Politics?**
+
 Participation in the facilities is where it’s at.
 Process at the facilities can get into discussion with the city.
 
 **Costs?**
+
 Tool must be good, and they can discuss it with their internal IT.
 And IT can order external help.
  
@@ -198,54 +204,66 @@ Corona was what kicked the idea into gear, it now is necessary to use digital to
 Now is a good time to get youngsters committed to such tools. And it will be used after.
  
 **Why should parents not be involved and what’s the intention behind it?**
+
 German youth work involves the youngster. Facilities have no contact to the parents.
 Youth orgas are orgas of and for the youngsters, not the parents. Parents are only involved if legally required.
 Youth groups are a place to empower them.
 
 **What's the difference between groupleader and staff?**
+
 Staff work in facilities, educationalists
 Group leaders are youngster with some responsibility that work voluntarily
  
 **Privacy guidelines?**
+
 Respect the EU data protection
 And the German youth protection act
 No specific guidelines by the organisation
  
 **Are there existing Government tools that support youth engagement?**
+
 Existing tools are not easy to handle and do not meet the specific needs.
 Easy to handle and access.
 
 **Do we want to ensure that interactions are PG (What about censorship)?**
+
 Moderatos (group leader or educationalist) can censor certain things (image or text)
  
 **Registering?**
+
 Members of youth organisations and facilities staff and visitors should be able to register
 Registration must be approved by group leaders or staff.
  
 **Instagram accounts that are used?**
+
 Instagram accounts of facilities are public. Visitors are mostly private because they are minors.
 Should be able to post links to the tool on Instagram.
  
 **Forum?**
+
 Discussion can lead to a process!
 Visitors can initiate things that not only relate to the facilities but also their district.
  
 Discussion should also be available, and they should be able to transform into a process
  
 **How do staff approach the KJR?**
+
 Most staff are educationalist and approve other staff.
  
 **How do youngsters approach the KJR ?**
+
 Youngsters go to youth centres.
 Member-organisation hold a meeting twice a year and vote for board members and they discuss the rules for the KJR.
 
 **How do youngsters have first contact with KJR?**
+
 Youngsters that visit the centres get info from the educationalist
 Members of youth orgas get info directly from the KJR.
 They can also contact the KJR.
 Visitors in the youth centres tell educationalists what their needs are and they relay that to the KJR.
  
 **Events on their Website? Who are they for who creates them ?**
+
 Events are for educationalist list and youngsters.
 Organized by board members and educationalists.
  
@@ -253,6 +271,7 @@ Side mention by Mrs. Sauer:
 The feature of Voting is very important!
  
 **How do discussions transform to a process ?**
+
 Youngsters should also be able to move to forward
 Not all action/responsibility should lie with the moderator
 
