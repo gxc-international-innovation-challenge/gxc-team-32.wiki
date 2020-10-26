@@ -1,6 +1,8 @@
 # Research 
 
-[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Reseach%20Just%20Lost.png]]
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/958fcfd2-7625-4abd-a1c5-8ba45e9d296d.png]]
+
+(https://app.mural.co/invitation/mural/team324804/1603170428666?sender=uf7895fad9976c304144a7725&key=ea5518c1-3621-40a9-8bf6-fc02e729be09)
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/e02f446a-8674-45f8-81f0-e8541f896711.png]]
 
