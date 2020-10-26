@@ -4,6 +4,8 @@
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/e02f446a-8674-45f8-81f0-e8541f896711.png]]
 
+(https://app.mural.co/invitation/mural/team324804/1603738440006?sender=uf7895fad9976c304144a7725&key=d0bd90d3-ffaa-4291-a6ab-c3729e707309)
+
 # Interviews
 
 ## Interview 1
