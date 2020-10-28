@@ -8,3 +8,6 @@ This means that the KJR wants to find a platform where members can connect on a 
  [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-10-26%20at%2019.21.33.png]]
 
 
+# Empathy Map
+
+
