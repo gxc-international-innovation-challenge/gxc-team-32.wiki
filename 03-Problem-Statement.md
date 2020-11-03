@@ -12,4 +12,4 @@ This means that the KJR wants to find a platform where members can connect on a 
 
  [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Empathy%20map.png]]
 
-
+https://app.mural.co/invitation/mural/team324804/1603816799682?sender=uf7895fad9976c304144a7725&key=aea874d6-e81f-431b-ba88-6f0257d276d1
