@@ -10,4 +10,6 @@ This means that the KJR wants to find a platform where members can connect on a 
 
 # Empathy Map
 
+ [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Empathy%20map.png]]
+
 
