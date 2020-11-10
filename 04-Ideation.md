@@ -30,5 +30,5 @@ So the new idea is to create an app where organizations and private persons can 
 
 * **Discussion forum:** a forum where the community can discuss about their ideas on events and activities
 
-****List of organizations:** a list of all registered organizations leading to information about them and the possibility to contact them directly**
+* **List of organizations:** a list of all registered organizations leading to information about them and the possibility to contact them directly**
 
