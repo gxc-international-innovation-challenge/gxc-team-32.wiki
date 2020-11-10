@@ -104,17 +104,13 @@ Available functions will be displayed in the description of each event which you
 
 EVENTually is as of right now limited to an app, but don’t worry future plans for a website is EVENTually on its way!
 
-**How will I know the address, is there a GPS in the app?**
+**How will the app know my location?**
  
--
+The app uses your phones GPS to know your location and therefore find events according to your set range.
 
 **What if the event gets cancelled, will I be informed?**
 
 You will be sent a notification or email if you choose this in settings. 
-
-**What if no one comes to my event?**
-
-Don’t be worried, there is bound to be people locally to further that would want to come to your event! Otherwise you are able to take your event of the list!
 
 **Can I report an event if I think it is offensive?**
 
@@ -126,15 +122,11 @@ Yes.
 
 **Can a parental lock be applied to certain events?**
 
-Events can be sorted depending on age ranges. Just go on settings to change what specific age you want to see! 
+Events can be sorted depending on age ranges. Just go on settings to change what specific age you want to see. 
 
 **Can I report people if they are offensive?**
 
 Yes, you can. Any report will be sent into moderation before action will be taken. 
-
-**How can I input my event?**
-
-You can click “create event” to put in the name and details and any pictures you want to include to make your event pop!
 
 **Can I limit the number of people that can come to my event?**
 
@@ -143,10 +135,6 @@ Yes, when editing your event you are able to take off the event from the lists o
 **Can I kick someone out of chat forums that I started?**
 
 Yes. 
-
-**Is it possible to unmatch with an event?**
-
-Yes, just go on report and there will be an option to unmatch an event. 
 
 **If I hold an exclusive event, can I stop others from matching?**
 
@@ -174,7 +162,7 @@ When wanting to join an event, the host will match you back if they approve of y
 
 **Are all the events free entry?**
 
-Events we sponsor are, private or individual events may cost. 
+The events entry prices can be seen on the events description.
 
 **Are there online events available?**
 
