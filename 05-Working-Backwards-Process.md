@@ -129,3 +129,107 @@ Because EVENTually offers the easiest way for your events to be discovered by in
 **Do I see how many people want to visit my event?**
 
 Yes. By clicking on the event in your event repository you can see a counter which shows you how many people added your event to their event calendar.
+
+**What if I can’t find the event for me?**
+
+Don’t be worried! We have so much variety in events with different interests both locally and abroad your bound to EVENTually find your event! 
+
+**What if there aren’t enough events locally?**
+
+You can adjust the distance in setting, which will allow you to expand your range of events so you can find events further from your location. 
+
+**Are wheelchair inclusive events available?**
+
+Events that are wheelchair inclusive will be displayed in the description which you can see before you swipe right!
+
+**How will I know what functions the events have, e.g wifi?**
+
+Available functions will be displayed in the description of each event which you can see before you swipe right!
+
+**What if I don’t have my phone?**
+
+EVENTually is as of right now limited to an app, but don’t worry future plans for a website is EVENTually on its way!
+
+**How will I know the address, is there a GPS in the app?**
+ 
+-
+
+**What if the event gets cancelled, will I be informed?**
+
+You will be sent a notification or email if you choose this in settings. 
+
+**What if no one comes to my event?**
+
+Don’t be worried, there is bound to be people locally to further that would want to come to your event! Otherwise you are able to take your event of the list!
+
+**Can I report an event if I think it is offensive?**
+
+Yes, you can. Any report will be sent into moderation before action will be taken. 
+
+**Is the chat monitored for explicit content?**
+
+Yes. 
+
+**Can a parental lock be applied to certain events?**
+
+Events can be sorted depending on age ranges. Just go on settings to change what specific age you want to see! 
+
+**Can I report people if they are offensive?**
+
+Yes, you can. Any report will be sent into moderation before action will be taken. 
+
+**How can I input my event?**
+
+You can click “create event” to put in the name and details and any pictures you want to include to make your event pop!
+
+**Can I limit the number of people that can come to my event?**
+
+Yes, when editing your event you are able to take off the event from the lists once it has reached your chosen guest count. 
+
+**Can I kick someone out of chat forums that I started?**
+
+Yes. 
+
+**Is it possible to unmatch with an event?**
+
+Yes, just go on report and there will be an option to unmatch an event. 
+
+**If I hold an exclusive event, can I stop others from matching?**
+
+No, but you can limit the number of people that can join
+
+**Can I throw events for just girls?**
+
+Yes, within settings you are able to choose if you want just girls to see your event whilst they swipe. 
+
+**Can I throw events for just boys?**
+
+Yes, within settings you are able to choose if you want just girls to see your event whilst they swipe. 
+
+**Is it just local events or can I go to events further away from me?**
+
+Definitely! You can adjust the distance of events available for you to be able to see events further from you!
+
+**I’m 14, how can I be stopped from joining an over 18 event?** 
+
+If you are 14, events that are labelled 18-21 will not be available to you. You will not be able to see these events whilst swiping. 
+
+**I’m a boy, how can I be stopped from joining girls only chat/ forum?**
+
+When wanting to join an event, the host will match you back if they approve of you to join in the chat. 
+
+**Are all the events free entry?**
+
+Events we sponsor are, private or individual events may cost. 
+
+**Are there online events available?**
+
+Yes!
+
+**Are online events conducted over zoom or Microsoft teams?** 
+
+This depends on the host, both systems are used. 
+
+
+
+
