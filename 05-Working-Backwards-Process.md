@@ -58,3 +58,47 @@ The benefit that EVENTually provides is that it is just about events and the org
 No as a private user the most functions are completely free to use. You don't have to pay to create an account and also swiping through the proposed events, saving them in your event calendar and posting in the discussion forum is free. Only to create and advertise an event you have to pay a fee based on your advertisements settings.
 
 ## Stakeholder Questions
+
+**What is EVENTually about?**
+
+EVENTually is all about finding the perfect event to participate in. Various organizations and private persons share their ideas on activities and advertise events they are going to arrange. By joining the world of EVENTually you can find events to join based on your interests, share your ideas on events and activities with the community and advertise your own events to gain participants.
+
+**How does EVENTually provide benefits compared to other services such as Facebook?**
+
+The benefit that EVENTually provides is that it is just about events and the organizations behind them. Compared to other social media where posts can only be seen by the group of people that “liked” your page EVENTually allows you to reach out to any user with interests according to your organization or events. EVENTually also makes it easier for your EVENTS to be found by people that are most likely to like and join them.
+
+**Which organizations is EVENTually interesting for?**
+
+It is interesting for any organization or company that arranges and organizes activities and events and wants to advertise them. No matter if it´s a sports club that wants to promote their tryout sessions to gain new members, a youth organization that arranges activities for youngsters or a disco that wants to promote its weekly parties every event has its place on EVENTually. The service allows you to reach out to any person that may be interested in joining your events.
+
+**Do I have to pay to use it?**
+
+The app itself and to register as a private user is completely for free. But to register as an organization a one time payment while account creation is required. Except for advertising an event all functions and features the app has to offer are for free regardless if it's a private user or an organization account. The fee for advertising events is based on the advertisements settings like duration and area.
+
+**Why should I create an organization's account instead of a free private account?**
+
+By creating an organization account your account is going to be verified and therefore everybody can be sure that this is the account of a real existing organization. Further it allows you to set a longer period and a bigger area for advertising your events compared to private accounts. Further advantages are that all verified organizations are listed on the app so every interested user is able to find you on EVENTually and get information about your organization and that events of verified organizations are listed prior to private events on the swiping feature.
+
+**How can I advertise my events?**
+
+By creating an event with the feature “create event” you can publish your events. You just enter all the asked information regarding your event like date, location, topic and a short description to let the users know what the event is about. After you finish the characteristics, you can adjust the advertisements settings. Adjust the duration and area you want to advertise your event in and set the age range for participants. Based on these settings the price for advertising is calculated. After the payment is done the event is automatically placed and can be seen by every person that applies to the set parameters.
+
+**Is it possible to talk to the community regarding my events?**
+
+Yes, in the discussion forum you can share any idea on any event you would have in mind. The forum is open to every user of EVENTually and therefore offers the possibility for everybody to participate. To ensure the discussion forum only shows relevant topics for every user the posts are filtered by personal preference settings, age and location. Further it is possible for users to contact you via the chat function which enables to answer specific questions or requests of separate users in private.
+
+**How can I sign up?**
+
+First you have to download the EVENTually app from the app store. After the installation you create an account by entering your email address, your organization's name and setting a password. After finishing the payment for account creation you will receive a verification mail. By finishing the registration via the link in the mail the account is fully registered and part of EVENTually.
+
+**I want youngsters to join my organization. Can I advertise my organization to reach possible candidates? **
+
+As EVENTually concentrates on events there is no specific feature regarding this topic at the moment. But if your organization is looking for new participants and therefore is organizing try-out sessions or open-door days advertising them on EVENTually is the perfect way to let every possible candidate know about it. Just create an event and it will be open for everybody to be discovered. Further you can add information on contact dates on your organization's profile to let interested people know how they can get in touch when they want to join.
+
+**Why should I advertise my event on EVENTually?**
+
+Because EVENTually offers the easiest way for your events to be discovered by interested persons. The app is all about events and therefore doesn´t offer other services that may distract users or make it complicated to actually discover events. By just swiping right an interested user can place your event in his or her event calendar. And from this point on they are most likely to visit it. 
+
+**Do I see how many people want to visit my event?**
+
+Yes. By clicking on the event in your event repository you can see a counter which shows you how many people added your event to their event calendar.
