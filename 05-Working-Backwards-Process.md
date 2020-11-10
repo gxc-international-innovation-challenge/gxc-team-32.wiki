@@ -91,7 +91,7 @@ Yes, in the discussion forum you can share any idea on any event you would have 
 
 First you have to download the EVENTually app from the app store. After the installation you create an account by entering your email address, your organization's name and setting a password. After finishing the payment for account creation you will receive a verification mail. By finishing the registration via the link in the mail the account is fully registered and part of EVENTually.
 
-**I want youngsters to join my organization. Can I advertise my organization to reach possible candidates? **
+**I want youngsters to join my organization. Can I advertise my organization to reach possible candidates?**
 
 As EVENTually concentrates on events there is no specific feature regarding this topic at the moment. But if your organization is looking for new participants and therefore is organizing try-out sessions or open-door days advertising them on EVENTually is the perfect way to let every possible candidate know about it. Just create an event and it will be open for everybody to be discovered. Further you can add information on contact dates on your organization's profile to let interested people know how they can get in touch when they want to join.
 
