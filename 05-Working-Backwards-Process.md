@@ -217,22 +217,3 @@ Yes. By clicking on the event in your event repository you can see a counter whi
 
 Every user that that placed your event in the event calendar will be informed on the app. 
 
-**Can I report people if they are offensive?**
-
-Yes, you can. Any report will be sent into moderation before action will be taken. 
-
-**Can I limit the number of people that can come to my event?**
-
-Yes, when editing your event you are able to take off the event from the lists once it has reached your chosen guest count. 
-
-**Can I kick someone out of chat forums that I started?**
-
-Yes.
-
-**Can I throw events for just girls?**
-
-Yes, within settings you are able to choose if you want just girls to see your event whilst they swipe. 
-
-**Can I throw events for just boys?**
-
-Yes, within settings you are able to choose if you want just girls to see your event whilst they swipe. 
