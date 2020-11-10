@@ -4,7 +4,7 @@ Based on the research the challenge giver interview and the already created prob
 
 To include everybody´s ideas we used the technique learned in the AWS-workshop. Everybody got 8 post its to write down ideas on the solution. After writing them down matching ideas were put together to one group. Groups with ideas from every participant are considered key features and therefore important for the solution. The other added features where chosen by voting.
 
-picture
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Ideation1.png]]
 
 So basically the solution was to create a virtual KJR meeting point to enable youngsters to interact with the KJRs community any place any time.
 
