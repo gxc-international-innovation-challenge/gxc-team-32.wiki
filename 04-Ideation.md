@@ -13,7 +13,7 @@ So basically the solution was to create a virtual KJR meeting point to enable yo
 Because the current circumstances there is no possibility to get further information on the exact activities and problems inside the KJR. Therefore creating an app for the KJR in particular is not possible. 
 As the new challenge is to think bigger and not just working on a solution for the KJR in particular we had to rework our solution.
 
-picture
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Ideation2.png]]
 
 We decided to focus on the event part of our first idea and make this feature the main point.
 So the new idea is to create an app where organizations and private persons can create events, advertise them and discuss about events and activities based on their interests. 
