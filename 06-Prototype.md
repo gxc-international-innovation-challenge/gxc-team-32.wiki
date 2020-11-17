@@ -4,6 +4,10 @@ This app allows youngsters with similar interest to connect with each other. Aft
 
 # Manual
 
+This is the manual to show how the app is working.
+
+Note that this is only a low fidelity prototype to show the key features of the app. All functions only work for the shown examples and are best explored in the same order as the manual shows.
+
 ## Log in
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%201.PNG]]
