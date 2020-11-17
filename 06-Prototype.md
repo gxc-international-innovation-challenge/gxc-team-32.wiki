@@ -12,4 +12,23 @@
 
 ## Chats
 
-## Forum
+## Discussion Forum
+
+The second icon on the menu bar on the bottom of the page leads to the discussion forum. By clicking it the forum opens and the entries to the forum can be seen in chronological order from newest on the top to oldest on the bottom. The forum offers two functions. First to create a new forum entry and second to open the conversation on an entry.
+
+### Forum entry
+
+A new entry can be created by clicking on the plus symbol on the bottom. The new page and keyboard opens and the entry can be written. 
+
+By clicking on the arrow on the top left corner the page can be left to go back to the forum and the created entry is discarded. By clicking on check on the top right corner the entry gets posted to the forum.
+
+### Show conversation
+
+The conversation on an entry can be opened by clicking on the entry. The new page opens and shows the posts in the conversation in chronological order from oldest on the top to newest on the bottom.
+
+By clicking on the plus symbol on the bottom the keyboard opens and a comment can be added to the conversation. The comment is shown on the bottom of the conversation.
+
+By clicking the arrow on the top left corner the page can be left to go back to the forum.
+
+
+
