@@ -34,7 +34,7 @@ By clicking the X on the top right corner of the info the info page closes.
 
 To switch between the months click the arrows on the top left corner.
 
-[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Chat%203.PNG]]
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Calendar%203.PNG]]
 
 ## Organizations
 
