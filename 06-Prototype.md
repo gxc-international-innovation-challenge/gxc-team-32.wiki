@@ -12,6 +12,20 @@
 
 ## Chats
 
+### Start chat
+
+By clicking on the chat symbol next to the organizations name on the organizations page the chat opens and a message can be written.
+
+### Continue conversation
+
+The last icon on the menu bar on the bottom of the page leads to the chat section. By clicking it the chats open and are listed in chronological order from newest message on the top to oldest on the bottom.
+
+By clicking on the chat the whole conversation can be opened.
+
+By clicking the plus on the bottom of the page a new message can be written and sent to the conversation partner.
+
+By clicking the arrow on the top left corner the chat can be closed to go back to the overview of all chats.
+
 ## Discussion Forum
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Forum%201.PNG]]
