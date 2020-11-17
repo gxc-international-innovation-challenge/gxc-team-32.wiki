@@ -16,7 +16,7 @@
 
 By clicking on the chat symbol next to the organizations name on the organizations page the chat opens and a message can be written.
 
-[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Chat%201.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Chat%202.PNG]]
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Chat%201.PNG]][[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Chat%202.PNG]]
 
 ### Continue conversation
 
