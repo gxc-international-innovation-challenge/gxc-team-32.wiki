@@ -15,3 +15,5 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 **04 Ideation:** Description of the ideation process
 
 **05 Working Backwards Process:** Storyboard + Feedback, Press Release, FAQs
+
+**06 Prototype:** description and manual of the prototype
