@@ -1,5 +1,7 @@
 # Description
 
+This app allows youngsters with similar interest to connect with each other. After signing up and logging in, they are able to start swiping through local and international events such as virtual movie nights and brunches, basketball games and much more. They can learn more about each event before swiping left or right. Once they have swiped right the event they will be to the in-app calendar so they can keep score. The app also contains forums in which they can discuss any topics they like and ask questions for anyone to respond to. Many events are sponsored by organisations, and you are able to chat to representatives in the chatroom.
+
 # Manual
 
 ## Log in
