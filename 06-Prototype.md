@@ -6,6 +6,12 @@ This app allows youngsters with similar interest to connect with each other. Aft
 
 ## Log in
 
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%201.PNG]]
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%202.PNG]]
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%203.PNG]]
+
 ## Events
 
 ## Calendar
