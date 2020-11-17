@@ -16,7 +16,7 @@ On this page Log in is possible when an account is existing. Click Log in to ope
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%203.PNG]]
 
-The reistration page shows how to create an new account. To open the app click on Sign in on the bottom of the page to go back and then click Sign in to open the app.
+The reistration page shows how to create an new account. To open the app click on Log in on the bottom of the page to go back and then click Log in to open the app.
 
 ## Events
 
