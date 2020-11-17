@@ -14,6 +14,8 @@
 
 ## Discussion Forum
 
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Forum%201.PNG]]
+
 The second icon on the menu bar on the bottom of the page leads to the discussion forum. By clicking it the forum opens and the entries to the forum can be seen in chronological order from newest on the top to oldest on the bottom. The forum offers two functions. First to create a new forum entry and second to open the conversation on an entry.
 
 ### Forum entry
