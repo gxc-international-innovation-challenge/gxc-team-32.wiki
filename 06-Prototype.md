@@ -8,9 +8,15 @@ This app allows youngsters with similar interest to connect with each other. Aft
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%201.PNG]]
 
+This is the first page that appears when opening the app. By clicking on the logo the Log in page opens.
+
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%202.PNG]]
 
+On this page Log in is possible when an account is existing. Click Log in to open the app click Sign in to create a new account.
+
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Login%203.PNG]]
+
+The reistration page shows how to create an new account. To open the app click on Sign in on the bottom of the page to go back and then click Sign in to open the app.
 
 ## Events
 
