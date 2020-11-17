@@ -20,6 +20,26 @@ The reistration page shows how to create an new account. To open the app click o
 
 ## Events
 
+When logging in the first page that opens is the event swiping feature.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Events%201.PNG]]
+
+It shows you a short description of the proposed event. By clicking on the green icon on the right side you can match the event and it´s then saved in your event calendar. If you don´t like the event click on the red icon on the left side to delete it from your list.
+
+To get more information on an event click the more information button on the top right corner.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Events%202.PNG]]
+
+By clicking the info page opens and gives you further details about the event.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Events%203.PNG]]
+
+By clicking the X on the top right corner the info page closes.
+
+When you swiped through all events matching your preferences this page is seen until there are new events to join.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Events%204.PNG]]
+
 ## Calendar
 
 The event calendar opens by clicking the calendar icon on the menu bar.
