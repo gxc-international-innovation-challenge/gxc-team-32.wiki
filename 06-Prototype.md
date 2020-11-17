@@ -22,6 +22,8 @@ The second icon on the menu bar on the bottom of the page leads to the discussio
 
 A new entry can be created by clicking on the plus symbol on the bottom. The new page and keyboard opens and the entry can be written. 
 
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Forum%202.PNG]]
+
 By clicking on the arrow on the top left corner the page can be left to go back to the forum and the created entry is discarded. By clicking on check on the top right corner the entry gets posted to the forum.
 
 ### Show conversation
