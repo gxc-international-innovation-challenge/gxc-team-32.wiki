@@ -34,6 +34,8 @@ By clicking on the organization a the information page of the organization opens
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Organizations%202.PNG]]
 
+By clicking on the arrow on the top left corner the information page closes and you go back to the list of organizations.
+
 ## Chats
 
 ### Start chat
