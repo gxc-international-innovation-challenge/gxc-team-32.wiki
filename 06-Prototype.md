@@ -24,6 +24,16 @@ The reistration page shows how to create an new account. To open the app click o
 
 ## Organizations
 
+The organizations page opens by clicking the first icon on the left side on the menu bar.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Organizations%201.PNG]]
+
+This page shows a list of all registered organizations.
+
+By clicking on the organization a the information page of the organization opens.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Organizations%202.PNG]]
+
 ## Chats
 
 ### Start chat
