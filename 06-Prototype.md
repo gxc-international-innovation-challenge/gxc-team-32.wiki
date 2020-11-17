@@ -22,6 +22,20 @@ The reistration page shows how to create an new account. To open the app click o
 
 ## Calendar
 
+The event calendar opens by clicking the clendar icon on the menu bar.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Calendar%201.PNG]]
+
+It shows all the events you decided to match. By clicking on the event the description of the event opens to show you details of the event.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Calendar%202.PNG]]
+
+By clicking the X on the top right corner of the info the info page closes.
+
+To switch between the months click the arrows on the top left corner.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Chat%203.PNG]]
+
 ## Organizations
 
 The organizations page opens by clicking the first icon on the left side on the menu bar.
