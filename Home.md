@@ -17,3 +17,5 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 **05 Working Backwards Process:** Storyboard + Feedback, Press Release, FAQs
 
 **06 Prototype Version1.0:** Description and manual of the first prototype
+
+**07 Business Model Canvas:** Business Model Canvas and short description
