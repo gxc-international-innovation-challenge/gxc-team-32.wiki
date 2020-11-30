@@ -25,3 +25,13 @@ The prototype looks pretty self-explaining and easy to use. Therefore the idea t
 As the KJR asked us a few times about data security we added "Terms of service" and "Privacy Policy" to accept before signing up for EVENTually
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Data%20Protection%201.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Data%20Protection%202.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Data%20Protection%203.PNG]]
+
+## Info Page
+
+The first page that opens is the newly added info page. This page shows the latest and most important info about the events you joined. 
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Info%20Page.PNG]]
+
+As the info page needed a button on the menu bar the calender got kicked out from the main bar and got included to the profile page.
+
+## Profile Page
