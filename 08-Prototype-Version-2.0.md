@@ -2,6 +2,9 @@
 
 After finishing the version 1.0 prototype we presented it to the KJR to receive a first feedback. Further we reached out to other organizations and users to get more feedback. Based on that feedback the prototype was improved to a better 2.0 version.
 
+**Link to prototype:**
+
+https://www.figma.com/file/tXoYXj24lmqSBjiJKFXOsV/Version-2.0?node-id=0%3A1
 
 # Feedback Version 1.0
 
