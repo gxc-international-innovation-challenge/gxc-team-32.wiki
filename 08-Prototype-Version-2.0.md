@@ -1,5 +1,8 @@
 # Description
 
+After finishing the version 1.0 prototype we presented it to the KJR to receive a first feedback. Further we reached out to other organizations and users to get more feedback. Based on that feedback the prototype was improved to a better 2.0 version.
+
+
 # Feedback Version 1.0
 
 ## Organizations
