@@ -19,3 +19,9 @@ The prototype looks pretty self-explaining and easy to use. Therefore the idea t
 ## Users
 
 # Changes and new Features
+
+## Data Security
+
+As the KJR asked us a few times about data security we added "Terms of service" and "Privacy Policy" to accept before signing up for EVENTually
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Data%20Protection%201.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Data%20Protection%202.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Data%20Protection%203.PNG]]
