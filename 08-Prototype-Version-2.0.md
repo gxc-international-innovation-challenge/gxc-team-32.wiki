@@ -18,6 +18,22 @@ The prototype looks pretty self-explaining and easy to use. Therefore the idea t
 
 ## Users
 
+### User 1
+
+I would like to click on more organisations than the KJR
+
+### User 2
+
+Children under 13 may not have phones or want to read so much text in forums. Will their parents be able to use the app on their behalf? Perhaps make the app more enticing for parents if so and do children or parents verify their ID before making an account? Otherwise good idea and app.
+
+### User 3
+
+The app is well built. Perhaps it would be better to add a giphy or "picture messages" in the chat if children are involved. There should be a section in which parents of minors are able to discuss the event and be able to say they are also attending as the guardian or to volunteer to help with the event. If this feature is included, perhaps there be a rating system for parents so organisations know if they want certain parents there. Also, it would be nice if there was a way for a member to recommend their friends to join the app.
+
+### User 4
+
+The app functions very well. If children are involved perhaps make it even easier to function, or more exciting to look at? Just as Netflix has a Kids section perhaps this app can also have a section that is more colourful for children. What are the data protection and verification system for the app as children are involved. Who will take responsibilities if there is a hacker or if people lie about their age? 
+
 # Changes and new Features
 
 ## Data Security
