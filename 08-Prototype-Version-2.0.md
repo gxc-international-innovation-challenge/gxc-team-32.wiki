@@ -92,3 +92,9 @@ You can then enter the private pages by returning to the organizations list, cli
 The private pages also include a list of under organizations or facilities and a list of events hosted by this organization.
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%203.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%204.PNG]]
+
+The forum also includes a voting function so that surveys and polls can be done. By clicking on one of the proposed options your opinion is considered and the result is shown to you.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%205.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%206.PNG]]
+
+By clicking the house icon on the menu bar you get back to the public page.
