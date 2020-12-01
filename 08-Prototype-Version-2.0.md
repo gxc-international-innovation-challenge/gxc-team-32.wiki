@@ -69,7 +69,7 @@ The first page that opens is the newly added info page. This page shows the late
 
 As the info page needed a button on the menu bar the calendar got kicked out from the main bar and got included on the profile page.
 
-## Profile Page and Calendar
+## Profile Page, Calendar and Settings
 
 As mentioned above the calendar got included to the profile page. The profile page is a new feature that lets you see your profile. It opens by clicking the icon on the top right corner. As you can see there are two buttons named profile and calendar with these butons you can change between the two functions.
 
@@ -78,6 +78,10 @@ As mentioned above the calendar got included to the profile page. The profile pa
 By clicking on an event in the calendar the info page of the event opens which shows you when and where the event takes place. By clicking on feed you get access to the events feed to get in contact with the host and other participants.
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Profile%203.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Profile%204.PNG]]
+
+By clicking the settings icon right next to the profile picture you open the settings. Here you can adjust the settings for the event search based on your preferences and interests. By clicking on more the membership deals open.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Settings%201.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Settings%202.PNG]]
 
 ## Private Pages
 
