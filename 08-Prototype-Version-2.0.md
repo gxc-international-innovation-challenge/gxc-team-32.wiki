@@ -84,3 +84,11 @@ To join an organization to get access to the private pages click on the organiza
 Then the page with the conditions to join the organization opens and the request formular can be filled in.
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Join%20Organization%202.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Join%20Organization%203.PNG]]
+
+You can then enter the private pages by returning to the organizations list, clicking on my organizations and the by choosng the organization. The first page that appears ist the info page. Just as the public info page it shows the latest information but just for this organization.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%201.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%202.PNG]]
+
+The private pages also include a list of under organizations or facilities and a list of events hosted by this organization.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%203.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%204.PNG]]
