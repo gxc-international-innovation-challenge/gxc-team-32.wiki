@@ -72,3 +72,15 @@ As mentioned above the calendar got included to the profile page. The profile pa
 By clicking on an event in the calendar the info page of the event opens which shows you when and where the event takes place. By clicking on feed you get access to the events feed to get in contact with the host and other participants.
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Profile%203.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Profile%204.PNG]]
+
+## Private Pages
+
+The biggest new feature is the private space for organizations. As the KJR stated that they only want participants that are allready members at KJR facilities we dicided to create a private space for organizations with such wishes.
+
+To join an organization to get access to the private pages click on the organization in the organizations list and then on join organization
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Join%20Organization%201.PNG]]
+
+Then the page with the conditions to join the organization opens and the request formular can be filled in.
+
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Join%20Organization%202.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Join%20Organization%203.PNG]]
