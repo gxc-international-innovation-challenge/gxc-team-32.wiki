@@ -49,6 +49,12 @@ The app functions very well. If children are involved perhaps make it even easie
 
 # Changes and new Features
 
+This is the description of the changes and new features compared to version 1.0.
+
+Note that this is only a low fidelity prototype to show the key features of the app. All functions only work for the shown examples and are best explored in the same order as the manual shows.
+
+Unfortunatelly the chat page and it´s functions doesn´t work on this prototype although it´s connected the same way as in version 1.0. We tried to reconnect it but still it won´t work. We´ll try to fix this for our endpresentation.
+
 ## Data Security
 
 As the KJR asked us a few times about data security we added "Terms of Service" and "Privacy Policy" to accept before signing up for EVENTually
@@ -97,4 +103,4 @@ The forum also includes a voting function so that surveys and polls can be done.
 
 [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%205.PNG]] [[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Private%20Page%206.PNG]]
 
-By clicking the house icon on the menu bar you get back to the public page.
+By clicking the house icon on the menu bar you return to the public page.
