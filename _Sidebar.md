@@ -2,13 +2,11 @@
 
 # Team
 
-- Team Members
+**- Team Members**
 
-- Team Canvas
+**- Team Canvas**
 
 # The Problem
-
-- 
 
 - Research
 
