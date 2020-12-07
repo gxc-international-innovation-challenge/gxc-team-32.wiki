@@ -8,7 +8,7 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **[Team Canvas:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Team-Canvas)** Visualization of the team alignment.
 
-**02 Research 1:** Research on the topic, interviews with stakeholders, open questions to the challenge giver as well as a conclusion about the current findings.
+**[Research:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Research):** Research on the topic, interviews with stakeholders, open questions to the challenge giver as well as a conclusion about the current findings.
 
 **03 Problem Statement:** Precise statement of the problem, Empathy map
 
