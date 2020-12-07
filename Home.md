@@ -14,7 +14,7 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **[Ideation:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Ideation)** Description of the ideation process
 
-**05 Working Backwards Process:** Storyboard + Feedback, Press Release, FAQs
+**[Empathy Map:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Empathy-Map)** 
 
 **06 Prototype Version 1.0:** Description and manual of the first prototype
 
