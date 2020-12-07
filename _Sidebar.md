@@ -16,7 +16,7 @@
 
 **- [Ideation](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Ideation)**
 
-**- Empathy Map**
+**- [Empathy Map](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Empathy-Map)**
 
 **- Story Board**
 
