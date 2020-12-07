@@ -28,7 +28,7 @@
 
 **- [Prototype Sprint 1](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Prototype-Sprint-1)**
 
-**- Prototype Sprint 2**
+**- [Prototype Sprint 2](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Prototype-Sprint-2)**
 
 # The Business Model
 
