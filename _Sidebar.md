@@ -8,22 +8,22 @@
 
 # The Problem
 
-- Research
+**- Research**
 
-- Problem Statement
+**- Problem Statement**
 
 # The Idea
 
-- Ideation
+**- Ideation**
 
-- Working Backwards
+**- Working Backwards**
 
 # Prototyping
 
-- Prototype Sprint 1
+**- Prototype Sprint 1**
 
-- Prototype Sprint 2
+**- Prototype Sprint 2**
 
 # Business Model
 
-- Business Model Canvas
+**- Business Model Canvas**
