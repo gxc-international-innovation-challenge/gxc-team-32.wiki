@@ -1,6 +1,6 @@
 # Home
 
-# Team
+# The Team
 
 **- Team Members**
 
@@ -18,12 +18,12 @@
 
 **- Working Backwards**
 
-# Prototyping
+# The Prototype
 
 **- Prototype Sprint 1**
 
 **- Prototype Sprint 2**
 
-# Business Model
+# The Business Model
 
 **- Business Model Canvas**
