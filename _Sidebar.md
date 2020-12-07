@@ -12,7 +12,13 @@
 
 - Research
 
-# Ideation
+- Problem Statement
+
+# The Idea
+
+- Ideation
+
+- Working Backwards
 
 # Prototyping
 
