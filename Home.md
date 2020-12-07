@@ -14,7 +14,7 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **[Ideation:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Ideation)** Description of the ideation process
 
-**[Empathy Map:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Empathy-Map)** 
+**[Empathy Map:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Empathy-Map)** Visualization of a customers wants and needs and his/her sourrounding
 
 **[Story Board:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Story-Board)**
 
