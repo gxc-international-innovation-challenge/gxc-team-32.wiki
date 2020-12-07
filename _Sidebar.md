@@ -26,7 +26,7 @@
 
 # The Prototype
 
-**- Prototype Sprint 1**
+**- [Prototype Sprint 1](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Prototype-Sprint-1)**
 
 **- Prototype Sprint 2**
 
