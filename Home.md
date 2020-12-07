@@ -16,9 +16,9 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **[Empathy Map:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Empathy-Map)** Visualization of a customers wants and needs and his/her sourrounding
 
-**[Story Board:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Story-Board)**
+**[Story Board:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Story-Board)** Short Visualization on how the app can be used
 
-**[Press Release:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Press-Release)**
+**[Press Release:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Press-Release)** Imaginery press release of EVENTually
 
 **[FAQs:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/FAQs)** Frequently asked questions from customers and organizations
 
