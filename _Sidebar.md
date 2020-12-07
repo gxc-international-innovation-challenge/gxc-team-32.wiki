@@ -20,7 +20,7 @@
 
 **- [Story Board](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Story-Board)**
 
-**- Press Release**
+**- [Press Release](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Press-Release)**
 
 **- FAQs**
 
