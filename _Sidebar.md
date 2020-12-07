@@ -4,7 +4,7 @@
 
 **- Team Members**
 
-**- Team Canvas**
+**- [Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Team-Canvas)**
 
 # The Problem
 
