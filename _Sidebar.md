@@ -10,7 +10,7 @@
 
 **- [Research](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Research)**
 
-**- Problem Statement**
+**- [Problem Statement](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Problem-Statement)**
 
 # The Idea
 
