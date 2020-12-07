@@ -24,6 +24,6 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **[Prototype Sprint 1:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Prototype-Sprint-1)** Description and manual of the first prototype
 
-**07 Business Model Canvas:** Business Model Canvas and short description
+**[Prototype Sprint 2:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Prototype-Sprint-2)** Feedback on version 1.0 and resulting changes and new features 
 
-**08 Prototype Version 2.0:** Feedback on version 1.0 and resulting changes and new features 
+**07 Business Model Canvas:** Business Model Canvas and short description
