@@ -22,4 +22,10 @@
 
 # Prototyping
 
+- Prototype Sprint 1
+
+- Prototype Sprint 2
+
 # Business Model
+
+- Business Model Canvas
