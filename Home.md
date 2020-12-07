@@ -18,7 +18,7 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **[Story Board:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Story-Board)** Short Visualization on how the app can be used
 
-**[Press Release:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Press-Release)** Imaginery press release of EVENTually
+**[Press Release:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Press-Release)** Imaginary press release of EVENTually
 
 **[FAQs:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/FAQs)** Frequently asked questions from customers and organizations
 
