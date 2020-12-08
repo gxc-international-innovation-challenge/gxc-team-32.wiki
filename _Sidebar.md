@@ -4,6 +4,8 @@
 
 **- Summary**
 
+**- [Presentation](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Presentation)**
+
 # The Team
 
 **- Team Members**
