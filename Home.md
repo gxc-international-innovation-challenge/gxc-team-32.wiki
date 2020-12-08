@@ -8,7 +8,7 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 **Summary:** Short Summary of the project and most important information
 
-**[Presentation](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Presentation)**
+**[Presentation:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Presentation)** Slides of the final presentation
 
 **Team Members:** Short description of all the team members
 
