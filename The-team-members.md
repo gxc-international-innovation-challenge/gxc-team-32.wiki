@@ -15,7 +15,7 @@ Study: High Tech Manufacturing
 
 University of Applied Sciences Campus Vienna 
 
-
+[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/3ED662E6-915C-49B4-B2D5-4BD58C416BB3_1_105_c.jpeg]]
 
 **Hawwa Bakht-Noor**
 Nationality: British
