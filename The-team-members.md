@@ -24,7 +24,7 @@ University of Greenwich
 Currently exchange student at Hochschule München 
 
 
-[[https://github.com/gxc-international-innovation-challenge/gxc-team-32/blob/main/Screenshot%202020-11-26%20at%2018.48.35.png]]
+
 
 **Nele Tüxen**
 German 
