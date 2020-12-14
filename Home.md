@@ -20,7 +20,7 @@ Team Members: Hawwa Bakht-Noor; Lukas Zwicklhuber; Nele Tüxen
 
 ### **The Problem**
 
-**Challenge:** Challenge Statement and links to the introduction videos
+**[Challenge](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Challenge)** Challenge Statement and links to the introduction videos
 
 **[Research:](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Research):** Research on the topic, interviews with stakeholders, open questions to the challenge giver as well as a conclusion about the current findings.
 
