@@ -8,7 +8,7 @@
 
 # The Team
 
-**- Team Members**
+**- [Team Members](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/The-team-members)**
 
 **- [Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-32/wiki/Team-Canvas)**
 
