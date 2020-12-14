@@ -10,4 +10,4 @@ We moved on to our empathy map, where we created our persona Alex aged 17, to se
 
 We finally moved on to our Prototype, bringing EVENTually to life. We used Figma to organise the layout of our app and to create an interactive display for others to test out for a better understanding of our final idea. Lastly, our business model canvas goes into much more specific detail about the app such as revenue streams, key partners, the cost structure etc.
 
-And so, in the end, we created, EVENTually.
+And so, in the end, this is how we created, EVENTually.
